@@ -150,7 +150,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nokogiri (1.19.4)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
@@ -167,7 +167,7 @@ GEM
     psych (5.3.1)
       date
       stringio
-    puma (8.0.2)
+    puma (8.0.4)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.7)
@@ -303,7 +303,7 @@ DEPENDENCIES
   jbuilder (~> 2.11, >= 2.11.5)
   listen (~> 3.8)
   pg (~> 1.5, >= 1.5.4)
-  puma (~> 8.0, >= 8.0.2)
+  puma (~> 8.0)
   rails (~> 8.0, >= 8.0.0)
   rubocop (~> 1.60)
   rubocop-rails (~> 2.23, >= 2.23.1)
